@@ -4,7 +4,7 @@ description: >-
   在 TikTok Symphony（如 Seedance）里用 AI
   做电商带货短视频：写提示词、做对照试验、处理安全审核失败、使用内置数字人，以及审片和向老板交片复盘时使用。
 ---
-准备产品参考图、判断要不要补拍，用 `ai-product-video-assets`。本 skill 只管在 Symphony 里出片和审片。
+准备产品参考图、判断要不要补拍，用 `ai-product-video-assets`。在多分镜画布上用制作单做策划与制作交接、按单执行，用 `symphony-multishot-handoff`。本 skill 只管在 Symphony 里写提示词、出片和审片。
 
 ## 目标、权限与额度
 - 最终要的是可上传的完整产品成片，不是研究笔记、试做原片，也不是把赠点花完。
