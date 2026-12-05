@@ -17,7 +17,7 @@ TikTok Shop US operations skills (methodologies, workflows, lessons learned)
 | [store-health-diagnosis](skills/store-health-diagnosis/SKILL.md) | 老板要一份电商店铺（如 TikTok Shop）全店诊断时使用：现价对比亚马逊价是否合理、折后回款、滞销归因、断货是否补货；全程只读导出、按多周期分析、抽查对账。 | 2026-11-15 |
 | [symphony-multishot-handoff](skills/symphony-multishot-handoff/SKILL.md) | 在 TikTok Symphony 画布上用多分镜模板做带货成片，策划与制作之间用带版本的制作单交接时使用；含固定设定、K 关键帧与 V 分段提示词、N+1 接头帧、18 格参考，以及按版本验收、只改出问题的段。 | 2026-11-29 |
 | [symphony-shoppable-video](skills/symphony-shoppable-video/SKILL.md) | 在 TikTok Symphony（如 Seedance）里用 AI 做电商带货短视频：写提示词、做对照试验、处理安全审核失败、使用内置数字人，以及审片和向老板交片复盘时使用。 | 2026-11-29 |
-| [tts-shop-page-design](skills/tts-shop-page-design/SKILL.md) | 对标竞品、重做或换季刷新 TikTok Shop 商城主页装修时使用；含必须实看真页并拆成后台模块、按本店现网链接和走货归类再出图、按模块比例出方案稿，以及不上现网、不写未批准折扣价、不用对方原图等红线。 | 2026-12-04 |
+| [tts-shop-page-design](skills/tts-shop-page-design/SKILL.md) | 对标竞品、重做或换季刷新 TikTok Shop 商城主页装修时使用；含必须实看真页并拆成后台模块、按本店现网链接和走货归类再出图、按模块比例出方案稿，生活图须一次生成并对照官方主图验收（禁止抠贴悬浮、错字标、纯背影；审阅长图展开全部轮播帧），以及不上现网、不写未批准折扣价、不用对方原图等红线。 | 2026-12-05 |
 | [tts-promo-pricing](skills/tts-promo-pricing/SKILL.md) | 为跟亚马逊价对齐的 TikTok Shop 设定或审核闪购价、叠加优惠时使用；含划线价公式、同时只能开一条闪购、商家券每单一张、建议闪购价先按店铺券反推（先不算粉丝券）、保留粉丝券/满减/满件折、成交价与亚马逊的关系，以及 FBT 滞销清仓例外。 | 2026-11-28 |
 | [tts-weekly-data-report](skills/tts-weekly-data-report/SKILL.md) | 每周给 TikTok Shop 店铺出数据周报（商品/SKU/视频/达人/售后差评）并分发给各岗位时使用；含美西时区截止时间、Seller Center 导出的坑、缺数和环比口径。 | 2026-11-24 |
 | [weekly-amazon-price-check](skills/weekly-amazon-price-check/SKILL.md) | 每周对照亚马逊 US 现价，给跟它对齐的店铺出调价、建议上架、建议删除清单时使用；含定价公式、查价方式、数据源冲突、快照更新与环比口径。 | 2026-12-02 |
